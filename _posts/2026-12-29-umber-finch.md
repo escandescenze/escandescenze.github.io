@@ -75,7 +75,7 @@ I ricercatori hanno individuato `umber-finch.bin` nella **directory di installaz
 
 *Nota importante:* nessuna fonte esaminata documenta la comparsa di `device_check_token` o delle altre stringhe nei log locali (`device_check_token` è documentato come endpoint API). Un risultato vuoto nei log non ha quindi valore conclusivo. I log possono inoltre contenere dati privati: **controllateli sempre prima di condividerli**.
 
-Gli script seguenti sono **non testati** e operano in sola lettura sui file originali, scrivendo esclusivamente nella cartella di evidenza sul Desktop. Non rimandate gli aggiornamenti di sicurezza per eseguire questi controlli.
+Gli script seguenti operano in sola lettura sui file originali, scrivendo esclusivamente nella cartella di evidenza sul Desktop. Non rimandate gli aggiornamenti di sicurezza per eseguire questi controlli.
 
 ### macOS (Terminale)
 

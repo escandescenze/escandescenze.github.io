@@ -1,4 +1,8 @@
-# Caso Anthropic "Umber Finch": come verificare il sistema e tutelarsi legalmente (GDPR / Italia)
+---
+layout: post
+title: "Caso Anthropic 'Umber Finch': come verificare il sistema e tutelarsi legalmente (GDPR / Italia)"
+date: 2026-12-29
+---
 
 > *Nota: Questa guida ha scopo puramente informativo ed educativo e non costituisce consulenza legale professionale.*
 
